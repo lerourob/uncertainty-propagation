@@ -2,7 +2,7 @@
 
 /*
 Lire le README afin de comprendre le fonctionnement
-Créé par LE ROUX Robin PMP2
+Créé par LE ROUX Robin 
 */
 
 //==== MAIN ====
@@ -10,15 +10,15 @@ int main(void)
 {
 
     //Valeur de x et y A COMPLETER
-    double x[]  = {0.498766261661592, 0.439268018082039, 0.360713145049641, 0.438316540936862};
-    double y[]  = {-0.619788758288394, -0.707743928643524, -0.866461091629782, -0.744727494896694};
+    double x[]  = {  };
+    double y[]  = {  };
 
     //Valeur incertitude ux et uy A COMPLETER
-    double ux[] = {0.0138, 0.0158, 0.0189, 0.0158};
-    double uy[] = {0.0181, 0.0221, 0.0319, 0.0241};
+    double ux[] = {  };
+    double uy[] = {  };
 
     // Nombre de mesures
-    int n = 4; //A COMPLETER
+    int n =  ; //A COMPLETER
  
 
 
